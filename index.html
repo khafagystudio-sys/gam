@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GAMZO</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header>
+  <div class="logo"><a href="index.html"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAFOElEQVR4nO2dS2gkVRSG/3Pv7e6k85hMRjKDDxgEdangwsSg6EQQ36CI4GYcnNkIuhQR3OnChQsVN+LOlagEsxgchEFwMYuMiii6UAafo0jSk2d3uqvqXhedxhH6UW26z6lKzge96k7d6vr6Ps6pcytUuP3rAEUMI30CBx0VIIwKEEYFCKMChFEBwqgAYVSAMCpAGBUgjAoQRgUIowKEUQHCqABhVIAwKkAYFSCMChBGBQijAoRRAcI46RNohzEAEYm0HXyAZyzUyZ4AAuo1DzSEypVKBoUSAUzNZ0qANYTGdoKTjx/B/XdOIoo9rOHpCYkPKDiDDz9bwyefXkFx3CJh6AqZEkAE+EbA/G3jWLj3mMg5XPr9VywuVcA1AmZvEiZgu+bFmq/WPcA4/WRPAJqTsFjbzHN/JgUcJFSAMCpAGBUgDOsy1BBgusxyzhKclYmAW3jmBRifAALqOx6odwluHAGVmP0iXE151LBFwQCTAGMI0XaCh09M4dF7DiFOfPueEIAQBxyacnj1jZ9gCny9wYdmD7zwzTps2cAzJYR4BBDg6wGzt47hsYeu7fn55eW/8fY7fwKTDqyZMQAoEQojhq1Z1iGomjLC9R5w0wWMTPDkY/7TdgisQyDvJNzHmitOAuIksAvgRpehwmQqG/p/IMJAM5chNF9c5FsAAVEcEBphMBnMAFCR4NwBvSHTD0SAjwOOThdww7EC/B4dBDRXa7/9FWGlEsE4YukJuRVgDaGxleD06SN4/tnjAzvuW+/9jNfevIzRaYc4Gb6B3E/Cg75zxV0LkHsBeUcFCKMChMm9gLwHyvkWEIBySfb+wV5hXYb282M1pvnq9jduzGDx/DpW1i4h8aFtRUMrFb5w1yTm5o72e8pDh1WATdnfQgB8zaPqqOsYQ45w8bsqLi5vdY7CLAGrEUKRMDfX/zkPG9Z0dNqCq9nZGdx8y1cojXVORxMBlfUEq1diuLLrGLU6S6gFYLyczdGWRUCcBLgJi3c/WsEH577serF21mI898wMvlg83vO4S2f/wJmXfoE93D1qjRPeHH8/sPUAIqC6E7C5HXUcLpwlxJUY61tJqmM6l+8JGBCYA2yXqgdnCUmR4FLWB3KmjYcF/yqoy0Vr5eL3wXVNTTZnpgNEptLRhP6ykUS9i7la70tWXHeDVUC7i3v1OO4DEHz69EKtHhBXImwCQKdVkCWgEmGrms1lEGscEMUBIcHuT/3f+7lEtFu2CFgLjBTTdYMnHrkO3//wIwpl27GQqhUJ33fHxOC+ywBhEWANob6Z4OST1+D1l2/q+fmls5fx1JlvURxvf2GtJdQ3ErxwagavvJi99EI/sAggAkIUcOP1xVSfr+54fH5+DZguAHGbX/busHLi7knMzw/2XLnhLc5NufWUCLCTDqPjtm2E6yyhFgeM5jwTCmRgEu5EslsV1y4XRNR8fz8EYhldnB0cVIAwuRYwjCGIe1hjFZA2wEqbOh7GdiZnB37IrvAJCEB5JF1zY+UU24QI2NhOl7buh80q70554vgvSq2HcDy4MIWnHzjc8SEcrQdmnLuwgfc/XkWxyx0xBKBUIhQdIWDv16x1jHoU0BhUsW8KWAQ0WwKieo9Nei2KzW1CvXpBM3c02NMnQ6yPK+CLAwJQKhmYUeo5uoSU24QsobmzcoBwT8KsgZgPgB9gxXGvGzx5INfL0P2AChBGBQijAoRRAcKoAGFUgDAqQBgVIIwKEEYFCKMChFEBwqgAYVSAMCpAGBUgjAoQRgUIowKEUQHCqABh/gHP/KA7EMlbngAAAABJRU5ErkJggg==" alt=""><span class="wordmark"><b>G</b>AMZO</span></a></div>
+  <div class="tools">
+    <button class="pill" id="lang" aria-label="Language">EN</button>
+    <select class="pill" id="cur" aria-label="Currency"><option>EGP</option><option>USD</option><option>EUR</option><option>SAR</option><option>AED</option></select>
+    <a class="cartbtn" id="cartlink" href="cart.html" style="text-decoration:none"><span data-t="cart"></span> <b id="count">0</b></a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+<aside id="sidenav" aria-label="Menu">
+  <button class="close" id="close2" aria-label="Close">✕</button>
+  <div class="promo"><img id="promoicon" alt=""><div><strong data-t="promoT"></strong><span data-t="promoS"></span></div></div>
+  <a href="index.html" data-t="nHome"></a>
+  <a href="index.html#games" data-t="nTopup"></a>
+  <a href="cards.html" data-t="nCards"></a>
+  <a href="subs.html" data-t="nSubs"></a>
+  <a href="gear.html" data-t="nGear"></a>
+  <a href="cart.html" data-t="nCart"></a>
+  <span class="soon"><span data-t="nOffers"></span><em data-t="soon"></em></span>
+  <a href="support.html" data-t="nSupport"></a>
+</aside>
+<div id="scrim"></div>
+<section class="carousel"><div class="peek prev" id="peekp" aria-hidden="true"></div><div class="slider" id="slider"><div id="slides"></div></div><div class="peek next" id="peekn" aria-hidden="true"></div><div class="ctrls"><button class="arr2" data-s="-1" aria-label="Previous">‹</button><div class="dots" id="dots"></div><button class="arr2" data-s="1" aria-label="Next">›</button></div></section>
+<main id="main"></main>
+<footer><div class="fgrid">
+<div class="fbrand"><span class="wordmark"><b>G</b>AMZO</span>
+<p class="fcopy">الحقوق محفوظة لـ GAMZO © 2026<br>شحن ألعاب وبطاقات واشتراكات</p></div>
+<div class="fcol"><h4>روابط مفيدة</h4>
+<a href="support.html">الشروط والأحكام</a>
+<a href="support.html">سياسة الخصوصية</a>
+<a href="support.html">سياسة الاسترجاع والشكاوى</a>
+<a href="support.html">التعاون والشراكات</a>
+<a href="support.html">عن GAMZO</a>
+<a href="support.html">تواصل معنا</a></div>
+<div class="fcol"><h4>طرق الدفع</h4>
+<div class="fpay"><span>الطلب عبر واتساب</span><span class="fpaySoon">طرق دفع إضافية (بانتظار التأكيد)</span></div></div>
+<div class="fcol"><h4>وسائل التواصل</h4>
+<div class="fsocial">
+<a href="https://www.instagram.com/gamzo.eg/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.facebook.com/profile.php?id=61596243264986" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 8.5V6.8c0-1 .6-1.6 1.7-1.6h1.6V2.4h-2.6c-2.6 0-4 1.8-4 4.3v1.8H8.5v3h2.7v8.5h3.3v-8.5h2.4l.6-3z"/></svg></a>
+<a href="https://wa.me/201113713983" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-4.8 0-8.5 3.6-8.5 8.2 0 1.7.5 3.2 1.4 4.6L3.5 20.5l4.3-1.3c1.3.8 2.7 1.2 4.2 1.2 4.8 0 8.5-3.6 8.5-8.2S16.8 3.5 12 3.5z"/><path d="M9.2 8.6c.3-.7.7-.7 1.1-.2l.8 1c.2.3.2.6 0 .9l-.5.6c.6 1.2 1.5 2.1 2.7 2.7l.6-.5c.3-.2.6-.2.9 0l1 .8c.5.4.4.8-.2 1.1-3.7 1.9-8.3-2.7-6.4-6.4z"/></svg></a>
+<a href="mailto:gamzo.eg@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 7l8 6 8-6"/></svg></a></div></div>
+</div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
